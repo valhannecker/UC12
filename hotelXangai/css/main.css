@@ -2,3 +2,12 @@
 
 @import url("layout.css");
 
+@import url("responsive/mobile.css");
+
+@import url("components/cabecalho.css");
+@import url("components/contato.css");
+@import url("components/localizacao.css");
+@import url("components/rodape.css");
+@import url("components/sobre.css");
+@import url("components/suite.css");
+@import url("components/turismo.css");
