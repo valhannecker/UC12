@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cabecalho {
+    background-color: rgb(137, 89, 27);
+    color: white;
+    padding: 25px;
+    gap: 30px;
+    display: flex;
+    align-items: center;
+}
+
+#campoInserir {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+}
+
+#btnInserir {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: rgb(205, 171, 125);
+    color: white;
+    cursor: pointer;
+}
+
+main {
+    background-color: rgb(228, 222, 213);
+    min-height: 100vh;
+    padding: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    height: fit-content;
+    overflow-wrap: break-word;
+}
+
+.btnExcluir {
+    background-color: rgb(170, 50, 50);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
